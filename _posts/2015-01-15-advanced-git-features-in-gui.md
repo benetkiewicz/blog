@@ -62,24 +62,24 @@ Perfect GUI for Git should allow you to do three things:
 ### Github for Windows
 At the time I am writing this, version 2.7.0.24 has just been released with partial add as a new feature.
 
-![GitHub partial add]({{ site.url }}images/github_add_lines.png)
+![GitHub partial add]({{ '/images/github_add_lines.png' | absolute_url }})
 
 Unfortunately I don't see a way to interactively rebase or reset history to a given point.
 
 ### Default Git Gui
 I was surprised that simple, ugly looking default Git Gui does have partial add functionality:
 
-![GitGUI partial add]({{ site.url }}images/gitgui_add_lines.png)
+![GitGUI partial add]({{ '/images/gitgui_add_lines.png' | absolute_url }})
 
 I didn't find a way to perform an interactive rebase.
 
 GitGUI allows reset operations:
 
-![GitGUI reset]({{ site.url }}images/gitgui_reset.png)
+![GitGUI reset]({{ '/images/gitgui_reset.png' | absolute_url }})
 
 It displays the following dialog window, where one can choose the type of reset:
 
-![GitGUI reset dialog]({{ site.url }}images/gitgui_reset_dialog.png)
+![GitGUI reset dialog]({{ '/images/gitgui_reset_dialog.png' | absolute_url }})
 
 ### SourceTree
 
@@ -87,19 +87,19 @@ This one is a real git power horse. It has all three tested features.
 
 Partial add:
 
-![SourceTree partial add]({{ site.url }}images/sourcetree_add_lines.png)
+![SourceTree partial add]({{ '/images/sourcetree_add_lines.png' | absolute_url }})
 
 Interactive rebase:
 
-![SourceTree interactive rebase]({{ site.url }}images/sourcetree_interactive.png)
+![SourceTree interactive rebase]({{ '/images/sourcetree_interactive.png' | absolute_url }})
 
-![SourceTree interactive rebase dialog]({{ site.url }}images/sourcetree_interactive_dialog.png)
+![SourceTree interactive rebase dialog]({{ '/images/sourcetree_interactive_dialog.png' | absolute_url }})
 
 Reset:
 
-![SourceTree reset]({{ site.url }}images/sourcetree_reset.png)
+![SourceTree reset]({{ '/images/sourcetree_reset.png' | absolute_url }})
 
-![SourceTree reset]({{ site.url }}images/sourcetree_reset_dialog.png)
+![SourceTree reset]({{ '/images/sourcetree_reset_dialog.png' | absolute_url }})
 
 ## Verdict
 SourceTree is a definite winner in this contest. It may not be as pretty as GitHub for Windows but I think I can get use to it. And when it comes to functionality, it is packed with advanced features and it looks like you can give your console day off if you have SourceTree installed.

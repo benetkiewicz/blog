@@ -11,9 +11,9 @@ This is the last post in the series about Azure Active Directory authentication 
 * [Authentication in Azure AD B2C][second]
 * [Azure AD Authorization][third]
 
-[first]: {{site.url}}azure/active/directory/csharp/2016/12/30/azure-ad-authentication.html
-[second]: {{site.url}}azure/active/directory/csharp/2017/02/05/authentication-in-azure-ad-b2c.html
-[third]: {{site.url}}azure/active/directory/csharp/2017/03/05/azure-ad-authorization.html
+[first]: {{ '/azure/active/directory/csharp/2016/12/30/azure-ad-authentication.html' | absolute_url }}
+[second]: {{ '/azure/active/directory/csharp/2017/02/05/authentication-in-azure-ad-b2c.html' | absolute_url }}
+[third]: {{ '/azure/active/directory/csharp/2017/03/05/azure-ad-authorization.html' | absolute_url }}
 
 ## Business case
 
@@ -73,11 +73,11 @@ As usual, I need Azure AD app configuration for my API. Next, edit application m
 Notice `allowedMemberTypes` being set to `Application` and the value of the role.
 Next, we design an onboarding process. Each partner that wants access to our API needs to have Azure AD application created. In newly create app in azure portal, go to _CONFIGURE_ and click big green _Add application_ button in the bottom. Search for Azure app that represents your API and click plus sign in the grid next to it.
 
-![Azure App Permissions]({{ site.url }}images/azure_app_permissions_listing.png)
+![Azure App Permissions]({{ '/images/azure_app_permissions_listing.png' | absolute_url }})
 
 Back in main settings panel, in _permissions to other applications_ section at the bottom, you will have a new row representing our API, with all _Application Permissions_ it provides. Select proper items from the list and save.
 
-![Azure App Selection]({{ site.url }}images/azure_app_permissions_selection.png)
+![Azure App Selection]({{ '/images/azure_app_permissions_selection.png' | absolute_url }})
 
 ### API code adjustments
 

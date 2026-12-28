@@ -1,5 +1,5 @@
 Overview
 -----
-This is jekyll source of [http://benetkiewicz.github.io/blog/](http://benetkiewicz.github.io/blog/)
+This is jekyll source of [https://benetkiewicz.pl/blog/](https://benetkiewicz.pl/blog/)
 
 ### Everyone is invited!

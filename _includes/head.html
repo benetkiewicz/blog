@@ -8,17 +8,17 @@
 
     <link rel="stylesheet" href="{{ "/css/main.css" | prepend: site.baseurl }}">
     <link rel="stylesheet" href="{{ "/css/pygments-vs.css" | prepend: site.baseurl }}">
-    <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
+    <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
     <script type="application/ld+json">
             {
                 "@context": "http://schema.org",
                 "@type": "Person",
                 "name": "Piotr Benetkiewicz",
-                "url": "https://benetkiewicz.github.io",
+                "url": "{{ site.url }}/",
                 "sameAs": [
                   "https://www.linkedin.com/in/piotrbenetkiewicz",
                   "https://github.com/benetkiewicz",
-                  "https://benetkiewicz.github.io/blog/"
+                  "{{ '/' | absolute_url }}"
                 ]
             }
     </script>
