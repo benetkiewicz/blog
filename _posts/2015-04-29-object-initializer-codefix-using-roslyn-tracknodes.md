@@ -76,7 +76,7 @@ Code fix is a lot more complex then most examples that you can find in Roslyn tu
 
 Applying few modifications on a immutable syntax tree has an interesting implication. After you apply your first modification to, let's say code block, all your references to nodes in the original syntax tree are lost (or I should rather say: inapplicable). Consider the following example:
 
-![roslyn block modification]({{ site.url }}images/roslyn-block-modification.png)
+![roslyn block modification]({{ '/images/roslyn-block-modification.png' | absolute_url }})
 
 After you perform the insert operation on Block, you cannot simply perform replace Statement1 with Statement4 in Block':
 

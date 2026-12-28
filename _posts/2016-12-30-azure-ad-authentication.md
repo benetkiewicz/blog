@@ -16,7 +16,7 @@ This is the first post in a series about Azure Active Directory. I want to cover
 
 Azure Active Directory (in this post I am referring to old Business to Enterprise type) is a cloud service that puts a synchronized mirror of On-Premise Active Directory in Azure Cloud and provides some neat APIs to work with it. On of the main reasons why Azure AD came to existence was to provide an easy licensing model for Office and other Enterprise tools in the cloud. The logic goes like that: enterprises use Office, enterprises also use Active Directory (On-Premise). Office 365 lives in a cloud, so let's move AD to the cloud, so enterprise can use their AD accounts for Office.
 
-![Azure AD Architecture]({{ site.url }}images/azure_ad_architecture.png)
+![Azure AD Architecture]({{ '/images/azure_ad_architecture.png' | absolute_url }})
 
 What's in that for us - developers? With AD we have a reliable and up-to-date user store which, with Azure boost, can be used for internet apps without any additional infrastructure. There are pretty good chances that if a company uses Office 365, you're almost set to get all the goodies from Azure AD. Moreover MSDN subscription licenses also have Azure for developers to play with and Azure AD is just one of services that can be used with that subscription. This is exactly what I'll be using in my demo.
 
@@ -78,7 +78,7 @@ private void ConfigureAuth(IAppBuilder app)
 ```
 
 There are couple of things that need explanation. First, `app.UseCookieAuthentication()` line says that we will have cookie based auth session. Important thing is that this middleware needs to be higher in a pipeline than OpenIdConnect middleware. OpenIdConnect doesn't have any session persistence on its own, so even if Azure authentication would work, without proper cookie management on application side, user still would look like anonymous and we would get infinite redirect loop.
-Second, we configure some core settings for OpenIdConnect. Authority URL is where all metadata manifests, sign-on/sign-out endpoints are, all that protocol good stuff. OpenIdConnect library needs only the root URL, it will figure out the rest automatically. If you're interested what are all these URLs related to your app, you can see them in azure portal. Go to your app definition in Azure portal and click _View Endpoints_ button in the bottom.![Azure View Endpoints]({{ site.url }}images/azure_endpoints.png)
+Second, we configure some core settings for OpenIdConnect. Authority URL is where all metadata manifests, sign-on/sign-out endpoints are, all that protocol good stuff. OpenIdConnect library needs only the root URL, it will figure out the rest automatically. If you're interested what are all these URLs related to your app, you can see them in azure portal. Go to your app definition in Azure portal and click _View Endpoints_ button in the bottom.![Azure View Endpoints]({{ '/images/azure_endpoints.png' | absolute_url }})
 
 There are multiple ways of building authority URLs. As you can see Azure portals builds them with guid/object id convention. The same result can be achieved by using tenant domain identifier as in the code. It's just easier to obtain, clearly visible in azure portal. So because my tenant _piotrais.onmicrosoft.com_ object id is _96a4c14c-38d2-481b-931e-59502b6a22a1_, the following authority URLs are in fact pointing to the same thing:
 

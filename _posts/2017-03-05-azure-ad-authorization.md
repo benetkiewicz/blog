@@ -7,8 +7,8 @@ categories: azure active directory csharp
 
 In the third part of this Azure AD series I will cover various features that can be utilized to implement authorization in your application. You can find previous posts [here][part1] and [here][part2].
 
-[part1]: http://benetkiewicz.github.io/blog/azure/active/directory/csharp/2016/12/30/azure-ad-authentication.html
-[part2]: http://benetkiewicz.github.io/blog/azure/active/directory/csharp/2017/02/05/authentication-in-azure-ad-b2c.html
+[part1]: {{ '/azure/active/directory/csharp/2016/12/30/azure-ad-authentication.html' | absolute_url }}
+[part2]: {{ '/azure/active/directory/csharp/2017/02/05/authentication-in-azure-ad-b2c.html' | absolute_url }}
 
 Azure supports groups and roles which are easilly transformable to ASP.NET Identity claims. If there are very refined rules driving your authorization, you can utilize Azure Graph API to get access to almost any data in directory's possession in order to make your security desisions.
 
@@ -20,7 +20,7 @@ You can manage groups and user assignments in both legacy and new portals or usi
 
 If all goes well, ASP.NET Identity will contain claims with IDs of all groups user is assigned to:
 
-![Azure principal claims groups]({{ site.url }}images/azure_principal_claims_groups.png)
+![Azure principal claims groups]({{ '/images/azure_principal_claims_groups.png' | absolute_url }})
 
 ### Groups in B2C
 
@@ -50,7 +50,7 @@ The above code requires some explanation. The goal is to make a _POST_ request t
 
 Please also note that you may not find _objectidentifier_ claim on your user's identity. It depends on B2C policy settings, so head out to new portal, navigate to _Policies_ -> _policy name_ -> _Edit_ -> _Application claims_, and select _User's Object ID_, see below:
 
-![Azure AD B2C objectid claim]({{ site.url }}images/azure_ad_b2c_objectidclaim.png)
+![Azure AD B2C objectid claim]({{ '/images/azure_ad_b2c_objectidclaim.png' | absolute_url }})
 
 ### Roles
 
@@ -85,7 +85,7 @@ There are some predefined global user roles in azure, like Global Admin or User,
 
 You can set user in role while assigning him to an app. In legacy portal go to application, click _users_ tab, select user and click _ASSIGN_ button in the bottom. The roles dropdown should appear automatically. Remember that if you have only one role for your app, you will not be presented with any choice and assigned users will automaticaly have this role assigned. Roles will automatically be translated to claims in ASP.NET Identity.
 
-![Azure portal roles assignment]({{ site.url }}images/azure_roles_assignment.png)
+![Azure portal roles assignment]({{ '/images/azure_roles_assignment.png' | absolute_url }})
 
 I haven't found a way to assign user to a role in new portal.
 
